@@ -1,7 +1,17 @@
+# Virtual Environment variables and credentials
 .venv/
+.env
+.env.*
+venv/
+
+# Python
 __pycache__/
 *.py[cod]
-.env
+
+# Test and Editor Files
 .pytest_cache/
 logs/
+.vscode/
+
+# macOS
 .DS_Store
