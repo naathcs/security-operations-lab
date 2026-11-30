@@ -1,0 +1,5 @@
+Events analysed: 30
+High/critical events: 3
+Users/source IPs with 3+ failed logons:
+- ana.ribeiro from 10.10.10.21: 7 failures
+- giovana.martins from 198.51.100.88: 5 failures

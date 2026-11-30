@@ -1,0 +1,6 @@
+hostname,department,platform,private_ip,assigned_user,asset_status
+WS-FIN-01,Finance,macOS 14,10.10.10.21,ana.ribeiro,Managed
+WS-FIN-02,Finance,Windows 11,10.10.10.22,elisa.rocha,Managed
+WS-HR-02,Human Resources,Windows 11,10.10.20.15,fabio.alves,Managed
+WS-OPS-04,Operations,Windows 11,10.10.30.44,bruno.costa,Managed
+VPN-GW-01,Infrastructure,Appliance,10.10.0.1,service.vpn,Critical

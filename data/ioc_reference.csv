@@ -1,0 +1,4 @@
+ip_address,description,training_risk,classification
+203.0.113.77,Synthetic suspicious destination used in scenario,high,training-only
+198.51.100.88,Synthetic external source used in password-guessing scenario,medium,training-only
+192.0.2.50,Synthetic known business service endpoint,low,training-only
