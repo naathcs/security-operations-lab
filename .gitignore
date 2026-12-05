@@ -12,6 +12,7 @@ __pycache__/
 .pytest_cache/
 logs/
 .vscode/
+README-print.pdf
 
 # macOS
 .DS_Store
