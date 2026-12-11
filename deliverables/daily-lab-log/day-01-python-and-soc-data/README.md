@@ -54,7 +54,7 @@ Loops and Conditions.
 
 ## Practice 04 
 
-Read the `security_events` filne with the `csv.DictReader`.
+Read the `security_events` file with the `csv.DictReader`.
 
 1. Use the *for loop* to get timestamp, event type, username, and source IP.
 2. Print only *event type* for every row. Add a count to the rows. Watch out for iterators consumption.
@@ -72,3 +72,38 @@ File  `src/day1_csv_practice.py`
 
 ## Practice 05
 
+Create a file to check failed logins. The practice is intended to notice the fails and examine them.
+
+1. Add a counter for `login success`.
+2. Print the counts for successes and fails and their totals (authentication events).
+3. Count failed logins by username using a dictionary. Initialize a username's count if it is not present, then increment it.
+
+### Answer
+
+File  `src/day1_failed_logins.py`
+1. Adding an *if statement* to an existing code that already checks for failure. The new addition is checking for sucesses.
+2. Another *if statement* is added to count the total authentication events. then three prints are following to display the total authentication events, and from this total, how many were a `FAILURE` and how many were a `SUCCESS`.
+3. This item call the file to check for the usernames and create a dictionary with the values and a zero value assigned to each username. A new script is started because of iterator consumption, the a *for loop* to call the username from the file. Still inside the loop, an *if statement* is started to check the actions in each row, in case of `FAILURE` the **zero** that was added in the dictionary, is incremented to the username that the loop checked in that row. The action will reapeat itself for every row of the file. Once every row is checked, the code exit the `open()` function with the script and a new *for loop* is started to check each username and failure in the created dictionary. The output of the loop is below.
+
+```
+User: ana.ribeiro | Failures: 7
+User: fabio.alves | Failures: 0
+User: giovana.martins | Failures: 5
+User: bruno.costa | Failures: 0
+User: elisa.rocha | Failures: 2
+```
+
+## Final Thoughts
+
+Being the first day of actual exercises focusing on Python foundations and simple security logs, it was interesting to learn and start to understand this side of the language and the security role in the IT field, and how important it is to have a professional to work securing the logs. 
+
+The goal is to understand the role of a Junior SOC Analyst through daily practice and using tools I am familiar with along with learning new tools used daily in the role and field. Pythong is a strong start to create small pieces of code that helps the analyst to filter the events, users, actions and severities and direction to the correct department and/or take the necessary action towards it.
+
+
+## References
+
+- [Python tutorial: basic expressions/types](https://docs.python.org/3/tutorial/introduction.html)
+- [Python control flow (if, for)](https://docs.python.org/3/tutorial/controlflow.html)
+- [Python data structures (lists/dictionaries)](https://docs.python.org/3/tutorial/datastructures.html)
+- [CSV module / DictReader](https://docs.python.org/3/library/csv.html)
+- [OWASP Logging Cheat Sheet](://cheatsheetseries.owasp.org/cheatsheets/Logging_Cheat_Sheet.html)
