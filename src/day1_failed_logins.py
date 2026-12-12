@@ -4,7 +4,7 @@ success_count = 0
 auth_count =0
 
 # ========== CODE ==========
-with open('data/security_events.csv', newline='', encoding='utf-8') as file:
+with open('../data/security_events.csv', newline='', encoding='utf-8') as file:
     reader = csv.DictReader(file)
 
 # ========== ANSWER BELOW ==========
@@ -24,7 +24,7 @@ with open('data/security_events.csv', newline='', encoding='utf-8') as file:
     print('Total Authentication events: ', auth_count)
 
 # Item 03
-with open('data/security_events.csv', newline='', encoding='utf-8') as file:
+with open('../data/security_events.csv', newline='', encoding='utf-8') as file:
     reader = csv.DictReader(file)
     userDict = {}
 
@@ -32,7 +32,7 @@ with open('data/security_events.csv', newline='', encoding='utf-8') as file:
         username = row['username']
         userDict[username] = 0
 
-with open('data/security_events.csv', newline='', encoding='utf-8') as file:
+with open('../data/security_events.csv', newline='', encoding='utf-8') as file:
     reader = csv.DictReader(file)
     for row in reader:
         username = row['username']
