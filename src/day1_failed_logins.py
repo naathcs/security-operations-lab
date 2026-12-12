@@ -4,7 +4,7 @@ success_count = 0
 auth_count =0
 
 # ========== CODE ==========
-with open('/Users/naathcs/Documents/Codes/30-day-plan/security_operations_30_day_lab/data/security_events.csv', newline='', encoding='utf-8') as file:
+with open('data/security_events.csv', newline='', encoding='utf-8') as file:
     reader = csv.DictReader(file)
 
 # ========== ANSWER BELOW ==========
@@ -24,7 +24,7 @@ with open('/Users/naathcs/Documents/Codes/30-day-plan/security_operations_30_day
     print('Total Authentication events: ', auth_count)
 
 # Item 03
-with open('/Users/naathcs/Documents/Codes/30-day-plan/security_operations_30_day_lab/data/security_events.csv', newline='', encoding='utf-8') as file:
+with open('data/security_events.csv', newline='', encoding='utf-8') as file:
     reader = csv.DictReader(file)
     userDict = {}
 
@@ -32,7 +32,7 @@ with open('/Users/naathcs/Documents/Codes/30-day-plan/security_operations_30_day
         username = row['username']
         userDict[username] = 0
 
-with open('/Users/naathcs/Documents/Codes/30-day-plan/security_operations_30_day_lab/data/security_events.csv', newline='', encoding='utf-8') as file:
+with open('data/security_events.csv', newline='', encoding='utf-8') as file:
     reader = csv.DictReader(file)
     for row in reader:
         username = row['username']
