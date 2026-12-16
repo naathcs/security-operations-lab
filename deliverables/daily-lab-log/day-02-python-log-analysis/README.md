@@ -62,3 +62,6 @@ Store records in a list.
 
 ### Answer
 
+1. Using a library to starte the usernames and assign a zero value to each user so the value count can be imcremeted. Then checking each for the usernames and in each username, looking for the `FAILURE` action. Every failure is count per user, and at the end, the library is printed with each user and its failure count.
+2. The same logic is used from the username grouped count, but instead of focusing on grouping the failures by username, the code focus on grouping by IP address. The outcome is similar to the previous exercise, with the difference being the IP as the output count instead of the username.
+3. The highest count started with the same logic from both previous exercises. The addition to this is the `sorted` function that will get all the values, from highest to lowest, then get the first item on the sorted list and display the IP address and the count of failures for that IP.
