@@ -65,3 +65,39 @@ Store records in a list.
 1. Using a library to starte the usernames and assign a zero value to each user so the value count can be imcremeted. Then checking each for the usernames and in each username, looking for the `FAILURE` action. Every failure is count per user, and at the end, the library is printed with each user and its failure count.
 2. The same logic is used from the username grouped count, but instead of focusing on grouping the failures by username, the code focus on grouping by IP address. The outcome is similar to the previous exercise, with the difference being the IP as the output count instead of the username.
 3. The highest count started with the same logic from both previous exercises. The addition to this is the `sorted` function that will get all the values, from highest to lowest, then get the first item on the sorted list and display the IP address and the count of failures for that IP.
+
+## Practice 05
+
+Create `triage report` file.
+
+1. Add counts for all event_type values using a dictionary.
+2. Count failed-login events by source IP and print descending order.
+3. If there are no failures, print a clear 'No failed login events found' message.
+4. Keep the input file path in one variable at the top.
+
+**Optional:** Handle `FileNotFoundError` with `try/except` and print a helpful message.
+
+### Answer
+
+1. Using a *for loop* to check each row, then inside the loop, add an *if statement* where it checks for specific actions such as `FAILURE` and `SUCCESS` and increment the counter. Once all the lines are checked, the loop is broken and a couple of lines are printed with the count for each action type, including the total and the action type by user. `Action` is the equivalent of `event type` in the csv file, while event type refers to the authentication processes, which was also check with a *for loop* and *if statement* following the same logic and print the count for each process along with the authentication by user.
+2. A similar logic was used with *for loop* and *if statement*, but user count was replaced by the `source IP` count, and after the loop break, it only prints the fails per IP address.
+3. Adding a *if statement* to the code, that check if the variable that counts the fails is empty. If so, a message is displayed.
+4. After trying all the sections with a path variable being called, the path variable is at the top of the page and is called throughout the code whenever is needed.
+
+**Optional:** A *try/except* was added to the code to handle the `FileNotFoundError` and instead of the code crashing, a message appears so the user can check if the path in the code is correct. 
+
+## Final Thoughts
+
+For this section, it was interesting to try and exercise all the practices into a more compacted code instead of several sections repeating itself to be an outcome that is one or two lines different from the previous one.
+
+The goal not only being to be able to compact the code for a more readable and easy way, but to understand the analysis of security data using Python. From a simple path import to analyzing an information or action by IP and how the amount of repetition can be flagged as critical.
+
+
+## References
+
+- [Python functions](https://docs.python.org/3/tutorial/controlflow.html#defining-functions)
+- [List comprehensions](https://docs.python.org/3/tutorial/datastructures.html#list-comprehensions)
+- [CSV DictReader/DictWriter](https://docs.python.org/3/library/csv.html)
+- [Sorting](https://docs.python.org/3/howto/sorting.html)
+- [OWASP Logging Cheat Sheet](https://cheatsheetseries.owasp.org/cheatsheets/Logging_Cheat_Sheet.html)
+- [NIST SP 800-61 Rev. 2, incident handling foundations](https://csrc.nist.gov/pubs/sp/800/61/r2/final) (older revision; foundational reading)
